@@ -6,7 +6,7 @@ namespace WhiteBoxTestingDemo
     {
         public static string Classify(int a, int b)
         {
-            if (a < 0 || b < 0)
+            if (a < 0 && b < 0)
                 return "error";
 
             if (a > b)
